@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Memoria Personalizado</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preload" href="imag/back.png" as="image">
+</head>
+<body>
+
+    <div id="difficulty-selector" class="selector-container">
+        <h1>Juego de Memoria</h1>
+        <p>Selecciona la dificultad:</p>
+        <button data-level="facil">Fácil (4 Pares)</button>
+        <button data-level="intermedio">Intermedio (8 Pares)</button>
+        <button data-level="dificil">Difícil (12 Pares)</button>
+        <button data-level="experto">Experto (16 Pares)</button>
+    </div>
+
+    <div id="game-container" class="hidden">
+        <header>
+            <h1>Encuentra los Pares</h1>
+            <div class="stats">
+                <p>Tiempo restante: <span id="time-remaining">60</span> segundos</p>
+            </div>
+        </header>
+    
+        <main>
+            <section id="game-board" class="game-board"></section>
+        </main>
+    </div>
+
+    <div id="result-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h2 id="result-text"></h2>
+            <img id="result-image" src="" alt="Resultado del juego">
+            <div class="modal-buttons">
+                <button id="retry-button">Volver a Intentar</button>
+                <button id="home-button">Volver al Inicio</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
